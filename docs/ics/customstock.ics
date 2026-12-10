@@ -6,41 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:gs22w1rWoFRzw6O_usTyR
-SUMMARY:RocketLab 发布财报
-DTSTAMP:20261209T182046Z
-DTSTART;VALUE=DATE:20261109
-DESCRIPTION:财务季度：Sep/2026。\n代码：RKLB，公司：RocketLab，行业: 软件。\n预计每股收益: ($0.06)，当
-	前市值: $33\,315\,209\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=RKL
-	B \n在富途查看：https://www.futunn.com/hk/stock/RKLB-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5Z7pl5ZMWbFdpL_TR1xEG
-SUMMARY:AST SpaceMobile 发布财报
-DTSTAMP:20261209T182046Z
-DTSTART;VALUE=DATE:20261109
-DESCRIPTION:财务季度：Sep/2026。\n代码：ASTS，公司：AST SpaceMobile，行业: 软件。\n预计每股收益: ($0
-	.41)，当前市值: $12\,581\,784\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symb
-	ol=ASTS \n在富途查看：https://www.futunn.com/hk/stock/ASTS-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wMI_vhHyx63uyQSQ4iRUu
+UID:7pLmcIRhYn5wDnHhwc9FO
 SUMMARY:英伟达 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Oct/2026。\n代码：NVDA，公司：英伟达，行业: 半导体。\n预计每股收益: $2.47，当前市值: $3
 	\,746\,585\,900\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NVDA \
@@ -54,9 +22,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0h_PR4BLNUFKx6JJQCt0U
+UID:nn7HyQPIofk35CXExZa3q
 SUMMARY:Palo Alto 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261118
 DESCRIPTION:财务季度：Oct/2026。\n代码：PANW，公司：Palo Alto，行业: 云计算。\n预计每股收益: $0.52，当前
 	市值: $278\,205\,170\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PAN
@@ -70,9 +38,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:J00n9d95XaS6_sNcWzBLm
+UID:jcFP5ha-2KFlrPkl-LrZP
 SUMMARY:阿里巴巴 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：BABA，公司：阿里巴巴，行业: 电子商务。\n预计每股收益: $1.56，当前市值: 
 	$201\,817\,309\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BABA \n
@@ -86,9 +54,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:MU6ebKSxvcOhBTrvQKn87
+UID:oSPjBYNhgbdW71NTRehx9
 SUMMARY:拼多多 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：PDD，公司：拼多多，行业: 电子商务。\n预计每股收益: $2.61，当前市值: $1
 	22\,412\,098\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PDD \n在富途
@@ -102,9 +70,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:esDuMjlZEgbwRwFReCVHe
+UID:hEObGDj_BDCKrBGU_o_cA
 SUMMARY:CrowdStrike 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:财务季度：Oct/2026。\n代码：CRWD，公司：CrowdStrike，行业: 云计算。\n预计每股收益: $0，当前市
 	值: $234\,931\,618\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CRWD
@@ -118,9 +86,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:H23eY_me_snPDck_6d8Gm
+UID:d9dHUgpBLtsa1qZj-Pr-h
 SUMMARY:Zscaler 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:财务季度：Oct/2026。\n代码：ZS，公司：Zscaler，行业: 云计算。\n预计每股收益: $0.12，当前市值: 
 	$31\,766\,317\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ZS \n在富途
@@ -134,9 +102,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nep-m7OMB4wUlsTkewSUK
+UID:XMKBRraJdmsgG2BUYin0X
 SUMMARY:BOSS直聘 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:财务季度：Sep/2026。\n代码：BZ，公司：BOSS直聘，行业: 人力资源。\n预计每股收益: ($0.02)，当前市值
 	: $6\,010\,986\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BZ \n在富
@@ -150,9 +118,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5R9K5cuXXkxPclGmWf1cB
+UID:2ADwqS-w0Ceqz-WQQ1t62
 SUMMARY:Rubrik 盘后发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261130
 DESCRIPTION:财务季度：Oct/2026。\n代码：RBRK，公司：Rubrik，行业: 云计算。\n预计每股收益: ($0.38)，当前市
 	值: $23\,402\,598\,400。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=RBRK 
@@ -166,9 +134,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:oYtvLAB_kfk6BXHxClGze
+UID:S-uNWfRpUkxhx5aCR59H4
 SUMMARY:携程 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Sep/2026。\n代码：TCOM，公司：携程，行业: 在线旅游。\n预计每股收益: $1.07，当前市值: $2
 	5\,969\,043\,500。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=TCOM \n在富途
@@ -182,9 +150,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ZgC_Fg3SPoCXAAv0GQ229
+UID:VOubCeR5Rha5KuH01Vk_Q
 SUMMARY:C3.ai 发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261202
 DESCRIPTION:财务季度：Oct/2026。\n代码：AI，公司：C3.ai，行业: 软件。\n预计每股收益: ($0.58)，当前市值: $
 	1\,763\,755\,010。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AI \n在富途查看
@@ -198,12 +166,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mzorT44KJriDmGXaMJbFG
-SUMMARY:博通 盘后发布财报
-DTSTAMP:20261209T182046Z
+UID:UU--Idq5KyOemgdmlZCwX
+SUMMARY:博通 发布财报
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:财务季度：Oct/2026。\n代码：AVGO，公司：博通，行业: 半导体。\n预计每股收益: $3.45，当前市值: $1\
-	,489\,563\,420\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AVGO \n
+	,510\,233\,340\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AVGO \n
 	在富途查看：https://www.futunn.com/hk/stock/AVGO-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -214,12 +182,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7iub18dOj4xV9xWK1UUg8
+UID:mviBCvfpH2cDKtKGbkHDX
 SUMMARY:美光 盘后发布财报
-DTSTAMP:20261209T182046Z
+DTSTAMP:20261210T200505Z
 DTSTART;VALUE=DATE:20261217
-DESCRIPTION:财务季度：Nov/2026。\n代码：MU，公司：美光，行业: 半导体。\n预计每股收益: $37.95，当前市值: $753
-	\,447\,990\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MU \n在富途查看：
+DESCRIPTION:财务季度：Nov/2026。\n代码：MU，公司：美光，行业: 半导体。\n预计每股收益: $37.95，当前市值: $837
+	\,192\,120\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MU \n在富途查看：
 	https://www.futunn.com/hk/stock/MU-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
