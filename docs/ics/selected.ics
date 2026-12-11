@@ -6,25 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:43Nnf0H6FuEqmfL90sf8a
-SUMMARY:TransDigm Group 发布财报
-DTSTAMP:20261210T200514Z
-DTSTART;VALUE=DATE:20261110
-DESCRIPTION:财务季度：Sep/2026。\n代码：TDG，公司：TransDigm Group，行业: 工业。\n预计每股收益: $11.
-	43，当前市值: $67\,743\,592\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol
-	=TDG \n在富途查看：https://www.futunn.com/hk/stock/TDG-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eEZAonh6avBxOlMe-nbrb
+UID:h6VT-j7C5SP6Pqg1KJoIF
 SUMMARY:Corteva 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261111
 DESCRIPTION:财务季度：Sep/2026。\n代码：CTVA，公司：Corteva，行业: 材料。\n预计每股收益: $0.09，当前市值:
 	 $8\,099\,759\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CTVA \n在
@@ -38,9 +22,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:-zBhhrW52JnzmcURxvYsy
+UID:dFcs49EyjSQTqzYu6Milg
 SUMMARY:思科系统 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Oct/2026。\n代码：CSCO，公司：思科系统，行业: 信息技术。\n预计每股收益: $1.15，当前市值: 
 	$402\,183\,291\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CSCO \n
@@ -54,9 +38,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:04w_80XZiiMgEOHsSEShJ
+UID:r19W3I4d-bvdlh-x70ErH
 SUMMARY:应用材料 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261112
 DESCRIPTION:财务季度：Oct/2026。\n代码：AMAT，公司：应用材料，行业: 信息技术。\n预计每股收益: $4.06，当前市值: 
 	$302\,320\,943\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AMAT \n
@@ -70,9 +54,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nl_q8RNdsZDjxo_n5LP-6
+UID:8Ncs6yVXKs_YZBKY14l5C
 SUMMARY:泰森食品 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261116
 DESCRIPTION:财务季度：Sep/2026。\n代码：TSN，公司：泰森食品，行业: 必需品。\n预计每股收益: $0.65，当前市值: $2
 	2\,497\,706\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=TSN \n在富途查
@@ -86,9 +70,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Pvlnug-egjdJIUE9G7Ru2
+UID:N_Tm6Mkhl-oGyXu7UToEl
 SUMMARY:英伟达 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Oct/2026。\n代码：NVDA，公司：英伟达，行业: 信息技术。\n预计每股收益: $2.47，当前市值: $
 	3\,746\,585\,900\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NVDA 
@@ -102,9 +86,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:kNixNPFH8e0NNFpQqRE1T
+UID:IlsPbyXeQh9SL8gN21xI-
 SUMMARY:家得宝 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Oct/2026。\n代码：HD，公司：家得宝，行业: 非必需消费品。\n预计每股收益: $3.86，当前市值: $
 	338\,226\,774\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=HD \n在富途
@@ -118,9 +102,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:65FzzzssX9sLi4iIDsWBN
+UID:_3xHaXMY-R4ij_kdfLiLH
 SUMMARY:华特迪士尼公司 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Sep/2026。\n代码：DIS，公司：华特迪士尼公司，行业: 通讯服务。\n预计每股收益: $1.67，当前市值
 	: $201\,918\,759\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=DIS \
@@ -134,9 +118,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:DztkOkabwpyLrBh7nFSJA
+UID:AOMBathFCUvJiHqLlr-y_
 SUMMARY:京东 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261117
 DESCRIPTION:财务季度：Sep/2026。\n代码：JD，公司：京东，行业: 非必需消费品。\n预计每股收益: $0.89，当前市值: $3
 	4\,177\,921\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=JD \n在富途查看
@@ -150,9 +134,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:GyIqrUrPCWOzi6FWUWmCG
+UID:AszJHl4aTgTy5EPG7tF5H
 SUMMARY:派拓网络 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261118
 DESCRIPTION:财务季度：Oct/2026。\n代码：PANW，公司：派拓网络，行业: 信息技术。\n预计每股收益: $0.52，当前市值: 
 	$278\,205\,170\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PANW \n
@@ -166,9 +150,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:JIBJvvrbsBUdGKEbCqA7g
+UID:WmyTQOVFpQXV-84597HL5
 SUMMARY:TJX Companies 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261118
 DESCRIPTION:财务季度：Oct/2026。\n代码：TJX，公司：TJX Companies，行业: 非必需消费品。\n预计每股收益: $1
 	.33，当前市值: $154\,326\,368\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symb
@@ -182,9 +166,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:RMGGikRGTxQfZTh3Cf-Bw
+UID:1g_XFIutCuy6QmMH6BYGO
 SUMMARY:劳氏公司 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261118
 DESCRIPTION:财务季度：Oct/2026。\n代码：LOW，公司：劳氏公司，行业: 非必需消费品。\n预计每股收益: $2.86，当前市值:
 	 $124\,991\,611\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LOW \n
@@ -198,9 +182,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dmHGEHJPC4LwsBZ80a0oY
+UID:NqKQKKL77Tfq3teOJe6yr
 SUMMARY:目标百货 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261118
 DESCRIPTION:财务季度：Oct/2026。\n代码：TGT，公司：目标百货，行业: 非必需消费品。\n预计每股收益: $2.05，当前市值:
 	 $75\,381\,457\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=TGT \n在
@@ -214,9 +198,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:EM9gi-RujpwkupS49NFTH
+UID:Wz1QePMODl4HNJ3qcGKyS
 SUMMARY:沃尔玛 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Oct/2026。\n代码：WMT，公司：沃尔玛，行业: 必需品。\n预计每股收益: $0.64，当前市值: $99
 	9\,969\,390\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=WMT \n在富途查
@@ -230,9 +214,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ZqlkYL0R1VS6rKclE_t7m
+UID:mek45Uo-lpF1mq-4edeEu
 SUMMARY:阿里巴巴 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：BABA，公司：阿里巴巴，行业: 电子商务。\n预计每股收益: $1.56，当前市值: 
 	$201\,817\,309\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BABA \n
@@ -246,9 +230,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nvH46JLabyub_EW4CGcQh
+UID:MBGhsLNQRFZTuja_BxrYn
 SUMMARY:拼多多 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Sep/2026。\n代码：PDD，公司：拼多多，行业: 非必需消费品。\n预计每股收益: $2.61，当前市值: 
 	$122\,412\,098\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PDD \n在
@@ -262,9 +246,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:SkDH0ZnGrLsXHzxo_LB4Q
+UID:6-Xkg5jIbSDv2JyR8V_O3
 SUMMARY:Intuit 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Oct/2026。\n代码：INTU，公司：Intuit，行业: 信息技术。\n预计每股收益: $2.47，当前市值
 	: $82\,848\,506\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=INTU \
@@ -278,9 +262,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m_L4zjER6xfy8qkB6fIn-
+UID:u6f638OXwP1pmAVd249Eu
 SUMMARY:罗斯百货 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Oct/2026。\n代码：ROST，公司：罗斯百货，行业: 非必需消费品。\n预计每股收益: $1.85，当前市值
 	: $70\,241\,354\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ROST \
@@ -294,9 +278,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:kxZykUJfkTmhMDhxRLzmm
+UID:ZKkbxJA7ivqdnoI2hqsVW
 SUMMARY:是德科技 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Oct/2026。\n代码：KEYS，公司：是德科技，行业: 信息技术。\n预计每股收益: $3.09，当前市值: 
 	$47\,910\,277\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=KEYS \n在
@@ -310,9 +294,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:SaGLTmYSCZpjsUTEm65D9
+UID:hdTej4IVm8lVjGd6g1R77
 SUMMARY:Bath & Body Works 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261119
 DESCRIPTION:财务季度：Oct/2026。\n代码：BBWI，公司：Bath & Body Works，行业:  Inc.。\n预计每股收益
 	: $0.12，当前市值: $3\,813\,112\,830。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?sy
@@ -326,9 +310,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2oXD4aihvf0Cr-Bb4qO8X
+UID:kQIVpHnS990KnThA6m1Zx
 SUMMARY:CrowdStrike 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:财务季度：Oct/2026。\n代码：CRWD，公司：CrowdStrike，行业: 信息技术。\n预计每股收益: $0，当前
 	市值: $234\,931\,618\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CRW
@@ -342,9 +326,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:RFMbPXtg96T3RaleAoojN
+UID:bnVwHpd2-UvE47LWgwGzw
 SUMMARY:慧与科技 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:财务季度：Oct/2026。\n代码：HPE，公司：慧与科技，行业: 信息技术。\n预计每股收益: $1.18，当前市值: $
 	54\,306\,583\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=HPE \n在富途
@@ -358,9 +342,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yMfl5tF94_yxD8ZhoIPuw
+UID:9lxkWva464eEJ83JFDMrU
 SUMMARY:安捷伦科技 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:财务季度：Oct/2026。\n代码：A，公司：安捷伦科技，行业: 卫生保健。\n预计每股收益: $1.72，当前市值: $4
 	8\,035\,037\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=A \n在富途查看：
@@ -374,9 +358,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:omL85IsACPetXuvoTIxAo
+UID:MDO2ZzONIgjE23R3Va1Rw
 SUMMARY:Zscaler 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:财务季度：Oct/2026。\n代码：ZS，公司：Zscaler，行业: 信息技术。\n预计每股收益: $0.12，当前市值:
 	 $31\,766\,317\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ZS \n在富
@@ -390,9 +374,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:CPkYUwCPSPFt5zIoa9wFh
+UID:33qWRKJMcM2Ji0AMZdK89
 SUMMARY:Zoom 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:财务季度：Oct/2026。\n代码：ZM，公司：Zoom，行业: 信息技术。\n预计每股收益: $1，当前市值: $23\,
 	710\,345\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ZM \n在富途查看：ht
@@ -406,9 +390,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:G-boRvNZus7HkeED-ELeQ
+UID:x6eYWSjynXyA0rlPnYTzT
 SUMMARY:Jacobs Engineering Group 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261123
 DESCRIPTION:财务季度：Sep/2026。\n代码：J，公司：Jacobs Engineering Group，行业: 工业。\n预计每股收
 	益: $2.11，当前市值: $17\,628\,356\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?
@@ -422,9 +406,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:VFdpBlKcnHXto5xXfSNE3
+UID:uz8B3a7KnrPNOkGd0xhZN
 SUMMARY:亚德诺半导体 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:财务季度：Oct/2026。\n代码：ADI，公司：亚德诺半导体，行业: 信息技术。\n预计每股收益: $3.89，当前市值:
 	 $151\,644\,766\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ADI \n
@@ -438,9 +422,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Eu-XKasZJk05lI0yndj4a
+UID:9BcdJ7Ve6N6azYytCK1Nk
 SUMMARY:美敦力 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:财务季度：Oct/2026。\n代码：MDT，公司：美敦力，行业: 卫生保健。\n预计每股收益: $1.34，当前市值: $1
 	22\,963\,526\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MDT \n在富途
@@ -454,9 +438,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:MLC3E91Mxl6wCksEoF4wf
+UID:Xb2DDwdILHLL80s9qKCIh
 SUMMARY:Autodesk 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:财务季度：Oct/2026。\n代码：ADSK，公司：Autodesk，行业: 信息技术。\n预计每股收益: $2.27，当前
 	市值: $53\,441\,298\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ADSK
@@ -470,9 +454,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:KADrCz-ryCDRdEtsE7wJ4
+UID:H88cBinPGEQzPbJ15psEs
 SUMMARY:Workday 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:财务季度：Oct/2026。\n代码：WDAY，公司：Workday，行业: 信息技术。\n预计每股收益: $1.28，当前市
 	值: $43\,194\,429\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=WDAY 
@@ -486,9 +470,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3EbTZI5q15_y4KmNr4uRu
+UID:r1HJUVgqJ0wGrP1SZNqQs
 SUMMARY:美元树 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:财务季度：Oct/2026。\n代码：DLTR，公司：美元树，行业: 非必需消费品。\n预计每股收益: $0.89，当前市值:
 	 $29\,017\,026\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=DLTR \n
@@ -502,9 +486,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Rh4GZDKkt_lOdHhjH6GDt
+UID:woP2EF9E-72plb8CabOrQ
 SUMMARY:惠普 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:财务季度：Oct/2026。\n代码：HPQ，公司：惠普，行业: 信息技术。\n预计每股收益: $0.74，当前市值: $25
 	\,196\,040\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=HPQ \n在富途查看
@@ -518,9 +502,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:MPbKXOEUH0olZuivZW1OG
+UID:YyuBI885CDlYPAiwVjQ71
 SUMMARY:百思买 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:财务季度：Oct/2026。\n代码：BBY，公司：百思买，行业: 非必需消费品。\n预计每股收益: $1.48，当前市值: 
 	$20\,893\,073\,400。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BBY \n在富
@@ -534,9 +518,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:DII-QF3rZybkLRshXd4r1
+UID:IzYKUf6YlX6V5pUqZVv0c
 SUMMARY:The J.M. Smucker Company 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261124
 DESCRIPTION:财务季度：Oct/2026。\n代码：SJM，公司：The J.M. Smucker Company，行业: 必需品。\n预计
 	每股收益: $2.57，当前市值: $13\,977\,813\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks:
@@ -550,9 +534,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9NiVrJ8wfO3UwWSsRSiAO
+UID:Kb_4zw_a3ZlQeAAtEaXf2
 SUMMARY:强鹿 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:财务季度：Oct/2026。\n代码：DE，公司：强鹿，行业: 工业。\n预计每股收益: $4.07，当前市值: $165\,
 	485\,298\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=DE \n在富途查看：ht
@@ -566,9 +550,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:C_33biQUOjAJZEd2RhVHf
+UID:xda41OjbZMUj0HYKKgegc
 SUMMARY:BOSS直聘 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:财务季度：Sep/2026。\n代码：BZ，公司：BOSS直聘，行业: 人力资源。\n预计每股收益: ($0.02)，当前市值
 	: $6\,010\,986\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BZ \n在富
@@ -582,9 +566,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:60RVWkk8DriHKsFBXSIVn
+UID:NIK3YO418ehXHUQ8sH-3D
 SUMMARY:Rubrik 盘后发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261130
 DESCRIPTION:财务季度：Oct/2026。\n代码：RBRK，公司：Rubrik，行业: 云计算。\n预计每股收益: ($0.38)，当前市
 	值: $23\,402\,598\,400。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=RBRK 
@@ -598,9 +582,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8a7lZVTv2vzE3TCSXqs2R
+UID:76esE7FpcFrjGLBwuaIS4
 SUMMARY:携程 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Sep/2026。\n代码：TCOM，公司：携程，行业: 在线旅游。\n预计每股收益: $1.07，当前市值: $2
 	5\,969\,043\,500。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=TCOM \n在富途
@@ -614,9 +598,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:A7tKzaZk_3Gf2WFEuEpNZ
+UID:w-IX3ULZMRkdgLrWvSlw_
 SUMMARY:美满电子科技 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Oct/2026。\n代码：MRVL，公司：美满电子科技，行业: 信息技术。\n预计每股收益: $0.79，当前市值
 	: $127\,089\,115\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MRVL 
@@ -630,9 +614,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:NtesgOqCDNogruiGtwSpj
+UID:kCIUoV7HHAw0qYv-85elb
 SUMMARY:Okta 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Oct/2026。\n代码：OKTA，公司：Okta，行业: 2020年12月21日。\n预计每股收益: $0.43
 	，当前市值: $37\,796\,286\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=O
@@ -646,9 +630,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Lzi3GoRNwuGnis9Pm71wC
+UID:Jl4FIGU0ukBP0HXE2dt4n
 SUMMARY:NetApp 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Oct/2026。\n代码：NTAP，公司：NetApp，行业: 信息技术。\n预计每股收益: $2.14，当前市值
 	: $33\,234\,096\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NTAP \
@@ -662,9 +646,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fZUUj4jIWIUKzGmml5Kqk
+UID:thfe_H7apuBTJH2GfFzC4
 SUMMARY:Copart 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:财务季度：Oct/2026。\n代码：CPRT，公司：Copart，行业: 工业。\n预计每股收益: $0.40，当前市值: 
 	$29\,597\,777\,900。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CPRT \n在
@@ -678,9 +662,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rNTDPnBka-xHJSqks32aJ
+UID:xBsrUa6jOVb_SckaOYNvp
 SUMMARY:赛富时 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261202
 DESCRIPTION:财务季度：Oct/2026。\n代码：CRM，公司：赛富时，行业: 信息技术。\n预计每股收益: $2.41，当前市值: $1
 	58\,320\,509\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CRM \n在富途
@@ -694,9 +678,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:CKIYBnMrn-BrDZOXGrrQd
+UID:IvT17sR-5vYQrJhnXik13
 SUMMARY:C3.ai 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261202
 DESCRIPTION:财务季度：Oct/2026。\n代码：AI，公司：C3.ai，行业: 软件。\n预计每股收益: ($0.58)，当前市值: $
 	1\,763\,755\,010。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AI \n在富途查看
@@ -710,9 +694,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:CDnPqI_daBTryObbCP9QB
+UID:VQ-PJhl-7juUFF-w3SEIB
 SUMMARY:克罗格 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:财务季度：Oct/2026。\n代码：KR，公司：克罗格，行业: 必需品。\n预计每股收益: $1.16，当前市值: $40\
 	,012\,386\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=KR \n在富途查看：h
@@ -726,9 +710,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2gC1tziXybwi8aFhllNvU
+UID:T1GH-uVOszMkypb9c41Kz
 SUMMARY:Dollar General 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:财务季度：Oct/2026。\n代码：DG，公司：Dollar General，行业: 非必需消费品。\n预计每股收益: $1
 	.41，当前市值: $29\,567\,062\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbo
@@ -742,9 +726,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:eT6uqWGS5V6rORqnjRDav
+UID:FgBldtNfLjT_Hi48C6DKj
 SUMMARY:犹他美容 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:财务季度：Oct/2026。\n代码：ULTA，公司：犹他美容，行业: 非必需消费品。\n预计每股收益: $5.71，当前市值
 	: $27\,212\,992\,500。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ULTA \
@@ -758,9 +742,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6OZ76flNNUcoD6DEemcET
+UID:kLDzrs2K1FozY6aXAHBsQ
 SUMMARY:布朗霍文 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:财务季度：Oct/2026。\n代码：BF.B，公司：布朗霍文，行业: 必需品。\n预计每股收益: $0.46，当前市值: $
 	13\,940\,296\,700。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BF.B \n在富
@@ -774,9 +758,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:i69ZGeIYNhOqdcNoLjm1y
+UID:M8KCbsoEk_WHB0-Gjk1jG
 SUMMARY:The Cooper Companies 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:财务季度：Oct/2026。\n代码：COO，公司：The Cooper Companies，行业: 卫生保健。\n预计每股收
 	益: $1.07，当前市值: $10\,987\,172\,900。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?
@@ -790,9 +774,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mRZ-R76B8-vCwKQ7w4Zg6
+UID:MTpzi11Px-avtMBReF1i7
 SUMMARY:荷美尔 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:财务季度：Oct/2026。\n代码：HRL，公司：荷美尔，行业: 必需品。\n预计每股收益: $0.38，当前市值: $10
 	\,737\,344\,500。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=HRL \n在富途查看
@@ -806,9 +790,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:F6_cI4CRnclpns4j1udrY
+UID:p_G2_JyjWkpKji5qMpyQ-
 SUMMARY:新思科技 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:财务季度：Oct/2026。\n代码：SNPS，公司：新思科技，行业: 信息技术。\n预计每股收益: $3.09，当前市值: 
 	$80\,450\,978\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=SNPS \n在
@@ -822,9 +806,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1APYR5BGfyMtOYsmONL8L
+UID:-uT5U26i8sBaR1udEboAp
 SUMMARY:AutoZone 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:财务季度：Nov/2026。\n代码：AZO，公司：AutoZone，行业: 非必需消费品。\n预计每股收益: $36.06，
 	当前市值: $48\,588\,009\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AZ
@@ -838,9 +822,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:_LNc4iCpggAtQkcaByXSJ
+UID:rTzYalUPUm0Uvwuq1btJ-
 SUMMARY:露露柠檬 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261208
 DESCRIPTION:财务季度：Oct/2026。\n代码：LULU，公司：露露柠檬，行业: 非必需消费品。\n预计每股收益: $0.99，当前市值
 	: $10\,149\,701\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LULU \
@@ -854,9 +838,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:scQ1l_oL3pJko-Rh5J3Bn
+UID:wYb52TnSju7L2lX_CwtpJ
 SUMMARY:博通有限 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:财务季度：Oct/2026。\n代码：AVGO，公司：博通有限，行业: 信息技术。\n预计每股收益: $3.45，当前市值: 
 	$1\,510\,233\,340\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AVGO
@@ -870,9 +854,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wqQuYiEd8EnEsVdyQqFN2
+UID:oX4H8NP2rDavN8aZ86cEa
 SUMMARY:Adobe 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:财务季度：Nov/2026。\n代码：ADBE，公司：Adobe，行业: 信息技术。\n预计每股收益: $5.11，当前市值:
 	 $80\,992\,518\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ADBE \n
@@ -886,9 +870,9 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fTXFKqVTNy0XjWfjPPCBa
+UID:87HPrir9TkD78694u-jrH
 SUMMARY:金宝汤公司 发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:财务季度：Oct/2026。\n代码：CPB，公司：金宝汤公司，行业: 必需品。\n预计每股收益: $0.44，当前市值: $
 	6\,510\,463\,500。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CPB \n在富途查
@@ -902,12 +886,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Ttn9pN8oYecd-CouyG-qB
-SUMMARY:Costco 盘后发布财报
-DTSTAMP:20261210T200514Z
+UID:DTbRD7p27avAzLyZMUsbd
+SUMMARY:Costco 发布财报
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261210
 DESCRIPTION:财务季度：Nov/2026。\n代码：COST，公司：Costco，行业: 必需品。\n预计每股收益: $4.92，当前市值:
-	 $479\,133\,598\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=COST \
+	 $473\,245\,614\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=COST \
 	n在富途查看：https://www.futunn.com/hk/stock/COST-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -918,12 +902,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f3fe9smJr86L86y5OTOQk
+UID:RXSsupehJ2We7NcqBX83b
 SUMMARY:甲骨文公司 盘后发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261214
 DESCRIPTION:财务季度：Nov/2026。\n代码：ORCL，公司：甲骨文公司，行业: 信息技术。\n预计每股收益: $1.56，当前市值:
-	 $300\,408\,177\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ORCL \
+	 $292\,576\,690\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ORCL \
 	n在富途查看：https://www.futunn.com/hk/stock/ORCL-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -934,12 +918,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:CDwCvabwV9VtwuCd_9iLA
+UID:hYd3We3z409lWs8HtFwpE
 SUMMARY:Lennar Corporation 盘后发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261216
 DESCRIPTION:财务季度：Nov/2026。\n代码：LEN，公司：Lennar Corporation，行业: 非必需消费品。\n预计每股收
-	益: $1.44，当前市值: $18\,846\,457\,900。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?
+	益: $1.44，当前市值: $18\,042\,353\,700。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?
 	symbol=LEN \n在富途查看：https://www.futunn.com/hk/stock/LEN-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -950,12 +934,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lf7vAvgI0o2WklKCq6vct
+UID:PnDEC48ooyRb_kggCnPwX
 SUMMARY:美光科技 盘后发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261217
-DESCRIPTION:财务季度：Nov/2026。\n代码：MU，公司：美光科技，行业: 信息技术。\n预计每股收益: $37.95，当前市值: $
-	837\,192\,120\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MU \n在富途
+DESCRIPTION:财务季度：Nov/2026。\n代码：MU，公司：美光科技，行业: 信息技术。\n预计每股收益: $38.01，当前市值: $
+	803\,991\,260\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=MU \n在富途
 	查看：https://www.futunn.com/hk/stock/MU-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -966,12 +950,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:UcCiZqel4DFITxkHNCZvc
+UID:DhBkKHKTs7PZAjNtllEPk
 SUMMARY:埃森哲 盘前发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:财务季度：Nov/2026。\n代码：ACN，公司：埃森哲，行业: 信息技术。\n预计每股收益: $3.90，当前市值: $1
-	63\,496\,313\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ACN \n在富途
+	61\,047\,544\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=ACN \n在富途
 	查看：https://www.futunn.com/hk/stock/ACN-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -982,12 +966,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:liMyqz-zGt1DdTLmTJOYw
+UID:GGWLbqt9q6LpE0xLcuHMr
 SUMMARY:信达思 盘前发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261217
-DESCRIPTION:财务季度：Nov/2026。\n代码：CTAS，公司：信达思，行业: 工业。\n预计每股收益: $1.36，当前市值: $88
-	\,952\,758\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CTAS \n在富途查
+DESCRIPTION:财务季度：Nov/2026。\n代码：CTAS，公司：信达思，行业: 工业。\n预计每股收益: $1.36，当前市值: $87
+	\,475\,642\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CTAS \n在富途查
 	看：https://www.futunn.com/hk/stock/CTAS-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -998,12 +982,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:NZihD905q8-zQc7GY5vbp
+UID:qGDNO92NgA_4sX7rv6D7T
 SUMMARY:Nike 盘后发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:财务季度：Nov/2026。\n代码：NKE，公司：Nike，行业: 非必需消费品。\n预计每股收益: $0.36，当前市值:
-	 $52\,357\,136\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NKE \n在
+	 $50\,634\,179\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NKE \n在
 	富途查看：https://www.futunn.com/hk/stock/NKE-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1014,12 +998,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ui0yJ7lMDeo68CuqyZnfr
+UID:a-_p4RXgwZm5Dmt7idSJ8
 SUMMARY:通用磨坊 盘前发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:财务季度：Nov/2026。\n代码：GIS，公司：通用磨坊，行业: 必需品。\n预计每股收益: $0.96，当前市值: $1
-	7\,136\,722\,900。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=GIS \n在富途查
+	7\,061\,866\,500。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=GIS \n在富途查
 	看：https://www.futunn.com/hk/stock/GIS-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1030,12 +1014,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:HUhtZkcnM5-tdz2m0EHfi
+UID:-m8rYrCvH8wgbh3ZLHNLZ
 SUMMARY:CarMax 盘前发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:财务季度：Nov/2026。\n代码：KMX，公司：CarMax，行业: 非必需消费品。\n预计每股收益: $0.40，当前市
-	值: $7\,206\,436\,400。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=KMX \n
+	值: $7\,102\,818\,300。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=KMX \n
 	在富途查看：https://www.futunn.com/hk/stock/KMX-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1046,12 +1030,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:-uktBqZmF7B3JPi3Mlaz8
+UID:O4inUbyhF2PVjAP8jKJJf
 SUMMARY:嘉年华公司 盘前发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261218
 DESCRIPTION:财务季度：Nov/2026。\n代码：CCL，公司：嘉年华公司，行业: 非必需消费品。\n预计每股收益: $0.23，当前市值
-	: $40\,069\,382\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CCL \n
+	: $39\,141\,601\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CCL \n
 	在富途查看：https://www.futunn.com/hk/stock/CCL-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1062,12 +1046,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:EtRb7t85BmF0yv-sI788i
+UID:La93OV-TkRGjtKwhdjR4A
 SUMMARY:达登餐饮公司 盘前发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261218
-DESCRIPTION:财务季度：Nov/2026。\n代码：DRI，公司：达登餐饮公司，行业: 非必需消费品。\n预计每股收益: $2.28，当前市
-	值: $26\,463\,068\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=DRI \
+DESCRIPTION:财务季度：Nov/2026。\n代码：DRI，公司：达登餐饮公司，行业: 非必需消费品。\n预计每股收益: $2.26，当前市
+	值: $26\,377\,080\,800。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=DRI \
 	n在富途查看：https://www.futunn.com/hk/stock/DRI-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1078,28 +1062,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:JeRROLE0oGo3VFCdi6EXC
-SUMMARY:蓝威斯顿 发布财报
-DTSTAMP:20261210T200514Z
-DTSTART;VALUE=DATE:20261218
-DESCRIPTION:财务季度：Nov/2026。\n代码：LW，公司：蓝威斯顿，行业: 必需品。\n预计每股收益: $0.87，当前市值: $7\
-	,149\,427\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LW \n在富途查看：h
-	ttps://www.futunn.com/hk/stock/LW-US 
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:hpzipgKCY-QMcg1mBD9rH
+UID:7NK0zPb7NTOX61F7eaW22
 SUMMARY:沛齐 盘前发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20261222
 DESCRIPTION:财务季度：Nov/2026。\n代码：PAYX，公司：沛齐，行业: 信息技术。\n预计每股收益: $1.29，当前市值: $4
-	1\,083\,707\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PAYX \n在富途
+	0\,111\,878\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PAYX \n在富途
 	查看：https://www.futunn.com/hk/stock/PAYX-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1110,12 +1078,12 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:eu5anPq11qg4Nse_EfAAy
-SUMMARY:Constellation Brands 发布财报
-DTSTAMP:20261210T200514Z
+UID:eoRF-vI9EUgkE_XDw9JGv
+SUMMARY:Constellation Brands 盘后发布财报
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20270106
 DESCRIPTION:财务季度：Nov/2026。\n代码：STZ，公司：Constellation Brands，行业: 必需品。\n预计每股收益
-	: $2.74，当前市值: $24\,559\,161\,300。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?s
+	: $2.74，当前市值: $24\,136\,163\,300。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?s
 	ymbol=STZ \n在富途查看：https://www.futunn.com/hk/stock/STZ-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -1126,13 +1094,29 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:iXnWOK5LwyvZ0kbPnIcNz
+UID:6F7U6AKhKdBtctb8eWpgz
 SUMMARY:康尼格拉食品 盘前发布财报
-DTSTAMP:20261210T200514Z
+DTSTAMP:20261211T212329Z
 DTSTART;VALUE=DATE:20270106
 DESCRIPTION:财务季度：Nov/2026。\n代码：CAG，公司：康尼格拉食品，行业: 必需品。\n预计每股收益: $0.34，当前市值: 
-	$6\,602\,601\,500。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CAG \n在富途
+	$6\,593\,053\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=CAG \n在富途
 	查看：https://www.futunn.com/hk/stock/CAG-US 
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:OBAVNXR6XUOZI9h-W-Jyj
+SUMMARY:蓝威斯顿 盘前发布财报
+DTSTAMP:20261211T212329Z
+DTSTART;VALUE=DATE:20270107
+DESCRIPTION:财务季度：Nov/2026。\n代码：LW，公司：蓝威斯顿，行业: 必需品。\n预计每股收益: $0.87，当前市值: $7\
+	,025\,424\,900。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LW \n在富途查看：h
+	ttps://www.futunn.com/hk/stock/LW-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
